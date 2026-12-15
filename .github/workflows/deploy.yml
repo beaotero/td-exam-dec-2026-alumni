@@ -42,7 +42,7 @@ jobs:
       run: |
         kubectl apply -f k8s/api-gw-configmap.yaml
         kubectl apply -f k8s/api-gw-svc.yaml
-        kubectl apply -f k8s/redis-secret.yam
+        kubectl apply -f k8s/redis-secret.yaml
         kubectl apply -f k8s/redis-svc.yaml
         kubectl apply -f k8s/redis-hl-svc.yaml
         kubectl apply -f k8s/redis-statefulset.yaml
